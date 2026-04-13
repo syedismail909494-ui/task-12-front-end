@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>BMW Report</title>
+    <style>
+        body{
+            font-family: Arial;
+            text-align: center;
+            background-color: #f2f2f2;
+        }
+
+        h1{
+            color: #003366;
+        }
+
+        .container{
+            background: white;
+            width: 60%;
+            margin: auto;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px gray;
+        }
+
+        button{
+            padding: 10px 20px;
+            font-size: 16px;
+            background-color: #003366;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover{
+            background-color: #0055aa;
+        }
+
+        img{
+            width: 400px;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>BMW Car Report</h1>
+
+<p>Click the button to see BMW details.</p>
+
+<button id="btn">Show BMW Info</button>
+
+<p id="output"></p>
+
+<img id="carImage" src="" alt="">
+
+</div>
+
+<script>
+
+function showBMW() {
+    document.getElementById("output").innerHTML =
+    "BMW (Bayerische Motoren Werke) is a German luxury automobile company known for performance, technology, and premium design.";
+
+    document.getElementById("carImage").src =
+    "https://upload.wikimedia.org/wikipedia/commons/4/44/BMW_G20_IMG_0169.jpg";
+}
+
+document.getElementById("btn").onclick = showBMW;
+
+</script>
+
+</body>
+</html>
